@@ -1,0 +1,1 @@
+An exhaustive list of fucntions and commands used to operate the chatbot.
